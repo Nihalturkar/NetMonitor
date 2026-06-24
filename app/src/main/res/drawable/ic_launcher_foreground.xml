@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="22"
+        android:translateY="22">
+
+        <!-- Speedometer outer arc -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M32,8 A28,28 0,1,0 32,56 A28,28 0,1,0 32,8z M32,12 A24,24 0,1,1 32,52 A24,24 0,1,1 32,12z" />
+
+        <!-- Speed tick marks around the arc -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="1.5"
+            android:pathData="M32,12 L32,16 M14.1,20 L17,22.2 M8,32 L12,32 M14.1,44 L17,41.8 M49.9,20 L47,22.2 M56,32 L52,32 M49.9,44 L47,41.8" />
+
+        <!-- Speedometer needle pointing upper-right (fast!) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M32,32 L48,18"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="3"
+            android:strokeLineCap="round" />
+
+        <!-- Center dot -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M32,32 m-3.5,0 a3.5,3.5 0,1,1 7,0 a3.5,3.5 0,1,1 -7,0" />
+
+        <!-- Down arrow (download) - left side -->
+        <path
+            android:fillColor="#80FFFFFF"
+            android:pathData="M18,47 L18,55 M14,52 L18,56 L22,52"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <!-- Up arrow (upload) - right side -->
+        <path
+            android:fillColor="#80FFFFFF"
+            android:pathData="M46,56 L46,48 M42,51 L46,47 L50,51"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+    </group>
+</vector>

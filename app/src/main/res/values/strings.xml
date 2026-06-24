@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NetMonitor</string>
+    <string name="speed_notification_channel">Speed Monitor</string>
+    <string name="alert_notification_channel">Data Alerts</string>
+    <string name="speed_channel_description">Shows real-time network speed</string>
+    <string name="alert_channel_description">Data usage warnings and alerts</string>
+</resources>
